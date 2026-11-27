@@ -20,9 +20,6 @@
 
 ---
 
-> I treat content like a product: find what the audience wants,
-> create for it, then keep improving.
-
 ## Why this kit
 
 Marketing work repeats: research, write, check, share, learn. I
@@ -44,17 +41,14 @@ process instead of a blank prompt.
 
 ## My view: audience comes first
 
-I see content the way a good business sees a product. You spot
-demand in the market, build for it, then take it to people.
+I treat marketing like building a product: if nobody needs it,
+polishing it won't help much.
 
-Content works the same way. Videos, articles, emails and other
-communication start with what the audience wants to watch, read
-and know. Shape each piece around that, then bring it to them.
+So before making anything, whether it's an article, video,
+campaign or tool, I look at what the audience wants or needs.
+Then I make it, share it, learn from how they respond and improve it.
 
-So in my marketing, customers, viewers and visitors come first,
-ahead of any internal opinion or job title.
-
-**Audience demand > Content > Delivery > Feedback > Improve**
+**Audience demand > Create > Deliver > Feedback > Improve**
 
 ## Start here
 
